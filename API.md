@@ -1,7 +1,7 @@
 # Funkcje autorskiego API
-* Przesyłanie pliku z JS do Py
+* Przesyłanie zmiennej z JS do Py
 `send_to_py(value, name)`
-* Przesyłanie pliku z Py do JS
+* Przesyłanie zmiennej z Py do JS
 `send_to_js(value, name)`
 * Wykonywanie funkcji Py z pozycji JS
 `exec_py(function_name)`
