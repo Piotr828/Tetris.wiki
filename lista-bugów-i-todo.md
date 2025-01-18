@@ -5,3 +5,4 @@
 * tutorial
 * głośność muzyki
 * Ustawienia offline
+* Weryfikacja adresu e-mail
