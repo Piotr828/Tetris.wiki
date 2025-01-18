@@ -4,3 +4,4 @@
 * lokalny zapis ustawień
 * tutorial
 * głośność muzyki
+* Ustawienia offline
