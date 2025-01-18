@@ -5,3 +5,4 @@
 * głośność muzyki
 * Ustawienia offline (front-end)
 * Weryfikacja adresu e-mail
+* obsługa secrets
