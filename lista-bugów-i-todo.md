@@ -4,5 +4,5 @@
 * lokalny zapis ustawień
 * tutorial
 * głośność muzyki
-* Ustawienia offline
+* Ustawienia offline (front-end)
 * Weryfikacja adresu e-mail
