@@ -1,8 +1,13 @@
-* ładne komunikaty zakończenia gry
 * obsługa best score
 * lokalny zapis ustawień
 * tutorial
-* Ustawienia offline (front-end)
+
 * Weryfikacja adresu e-mail
 * obsługa secrets
+
+===================================
+Rozdzielone
+==================================
 * literówka w mailu
+* Ustawienia offline (front-end)
+* ładne komunikaty zakończenia gry
