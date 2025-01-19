@@ -9,4 +9,3 @@ Rozdzielone
 ==================================
 * literówka w mailu
 * Ustawienia offline (front-end)
-* ładne komunikaty zakończenia gry
