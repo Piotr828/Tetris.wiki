@@ -1,6 +1,5 @@
 Wszystkie
 =========
-* lokalny zapis ustawień
 * tutorial
 * Weryfikacja adresu e-mail
 * obsługa secrets
