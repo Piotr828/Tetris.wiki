@@ -1,6 +1,5 @@
 Wszystkie
 =========
-* obsługa best score
 * lokalny zapis ustawień
 * tutorial
 * Weryfikacja adresu e-mail
