@@ -1,3 +1,0 @@
-Wszystkie
-=========
-* obsługa secrets
