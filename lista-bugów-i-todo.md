@@ -7,4 +7,3 @@ Wszystkie
 Rozdzielone
 ==================================
 * literówka w mailu
-* Ustawienia offline (front-end)
