@@ -1,9 +1,8 @@
 Wszystkie
 =========
-* tutorial
-* Weryfikacja adresu e-mail
 * obsługa secrets
-
+* pauza
+* weryfikacja maili
 Rozdzielone
 ==================================
 * literówka w mailu
